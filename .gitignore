@@ -1,0 +1,17 @@
+/target/
+/dist/
+/snaply.ico
+*.log
+*.partial
+*.pdb
+*.exe
+*.zip
+.env*
+__pycache__/
+*.pyc
+/History/
+/keys.txt
+/frame.txt
+/widths.txt
+.vscode/
+.idea/
